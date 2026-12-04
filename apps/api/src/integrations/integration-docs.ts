@@ -40,7 +40,7 @@ export interface OpenApiDocument {
   paths: Record<string, Record<string, Operation>>;
 }
 
-/** Swagger tag of each system that calls EDM Tasks (each calls with its own API key). */
+/** Swagger tag of each system that calls miTask (each calls with its own API key). */
 const SYSTEMS: { system: IntegrationSystem; tag: string }[] = [
   { system: 'call_center', tag: 'intake: call center' },
   { system: 'sales', tag: 'intake: sales' },

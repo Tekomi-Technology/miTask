@@ -26,7 +26,7 @@ export function configureApp(app: INestApplication, env: Env): void {
   app.enableShutdownHooks();
 
   const config = new DocumentBuilder()
-    .setTitle('EDM Task Management API')
+    .setTitle('miTask API')
     .setDescription(
       'Technical ticket system for Electricidade de Moçambique. People sign in at /api/auth/sign-in; ' +
         'the other EDM systems send an API key made in the admin area, /admin → API keys (Authorization: Bearer <key>).'

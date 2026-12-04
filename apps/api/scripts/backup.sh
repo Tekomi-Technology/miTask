@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Backs up EDM Tasks: the database (tickets, accounts, settings…) as a pg_dump custom-format file checked to be
+# Backs up miTask: the database (tickets, accounts, settings…) as a pg_dump custom-format file checked to be
 # readable, plus a mirror of the photo attachments in S3.
 #
 #   apps/api/scripts/backup.sh     # the server's backend when apps/api/.env exists, else the development one
@@ -7,7 +7,7 @@
 # Settings (environment): BACKUP_DIR (./backups), KEEP_DAYS (14), DATABASES ("edm"; missing ones are
 # skipped), and for attachments BACKUP_S3_ENDPOINT (the public address on the server) or S3_ENDPOINT, S3_ACCESS_KEY,
 # S3_SECRET_KEY, S3_BUCKET (read from ENV_FILE too). Backups go to apps/api/backups unless BACKUP_DIR says otherwise.
-# Run it every night from cron, e.g.  15 2 * * *  /root/EDM-Task-Management/apps/api/scripts/backup.sh >> /var/log/edm-backup.log 2>&1
+# Run it every night from cron, e.g.  15 2 * * *  /root/miTask/apps/api/scripts/backup.sh >> /var/log/edm-backup.log 2>&1
 set -euo pipefail
 cd "$(dirname "$0")/.."
 # On the server the backend's settings are in .env here; on a developer machine there is none.

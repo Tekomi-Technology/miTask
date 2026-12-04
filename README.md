@@ -1,4 +1,4 @@
-# EDM Task Management
+# miTask
 
 Technical ticket system for Electricidade de Moçambique: complaints arrive from the Call Center system, team managers assign them, field staff fix them with the mobile app, and the Call Center confirms with the customer before the ticket closes.
 

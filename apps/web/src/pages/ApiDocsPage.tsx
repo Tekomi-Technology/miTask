@@ -187,9 +187,9 @@ function Webhooks({ system }: { system: IntegrationDocSystem }) {
   return (
     <section className="card">
       <div className="card-pad" style={{ gap: 10 }}>
-        <h2 style={{ margin: 0, fontSize: 18 }}>{t('What EDM Tasks sends back')}</h2>
+        <h2 style={{ margin: 0, fontSize: 18 }}>{t('What miTask sends back')}</h2>
         <p style={{ margin: 0 }}>
-          {t('EDM Tasks posts each event to the address set in')} <code>SALES_WEBHOOK_URL</code>.{' '}
+          {t('miTask posts each event to the address set in')} <code>SALES_WEBHOOK_URL</code>.{' '}
           {t('The header')} <code>X-EDM-Event</code> {t('names the event and')} <code>X-EDM-Signature</code>{' '}
           {t('is')} <code>sha256=&lt;HMAC&gt;</code> {t('of the body, signed with')}{' '}
           <code>SALES_WEBHOOK_SECRET</code>.{' '}
@@ -231,7 +231,7 @@ export function ApiDocsPage() {
           <h1>{t('API documentation')}</h1>
           <div className="subtitle">
             {t(
-              'The APIs the other EDM systems call to send work here, and what EDM Tasks sends back. Read from the running API, so it always matches it.'
+              'The APIs the other EDM systems call to send work here, and what miTask sends back. Read from the running API, so it always matches it.'
             )}
           </div>
         </div>

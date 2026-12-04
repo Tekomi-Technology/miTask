@@ -3,7 +3,7 @@ import { PermanentDeliveryError } from './delivery-error';
 
 /**
  * Posts an event to another system. The body is signed with the shared secret (X-EDM-Signature: sha256=<hex>),
- * so the receiver can check it came from EDM Tasks. 4xx answers are not retried; 5xx and timeouts are.
+ * so the receiver can check it came from miTask. 4xx answers are not retried; 5xx and timeouts are.
  */
 export async function sendWebhook(url: string, body: string, secret?: string): Promise<void> {
   const event = (JSON.parse(body) as { event?: string }).event ?? 'event';

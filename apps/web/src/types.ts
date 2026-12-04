@@ -1,5 +1,5 @@
 /**
- * The data formats of the EDM Tasks API, as this web app uses them. The API's own definitions
+ * The data formats of the miTask API, as this web app uses them. The API's own definitions
  * (apps/api/src/contract) are the reference: when the API changes, change this file to match.
  */
 

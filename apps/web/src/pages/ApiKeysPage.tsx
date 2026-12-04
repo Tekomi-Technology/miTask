@@ -42,7 +42,7 @@ function NewKey({ created, onDone }: { created: CreatedApiKey; onDone: () => voi
   );
 }
 
-/** Admin area → API keys: the keys the Call Center, Sales, NMS and stock systems call EDM Tasks with. */
+/** Admin area → API keys: the keys the Call Center, Sales, NMS and stock systems call miTask with. */
 export function ApiKeysPage() {
   useCrumbs([{ label: t('Administration') }, { label: t('API keys') }]);
   const queryClient = useQueryClient();
@@ -77,7 +77,7 @@ export function ApiKeysPage() {
         <div>
           <h1>{t('API keys')}</h1>
           <div className="subtitle">
-            {t('The other EDM systems call EDM Tasks with these keys.')}{' '}
+            {t('The other EDM systems call miTask with these keys.')}{' '}
             <Link to="/admin/api-docs">{t('What each system can call')}</Link>
           </div>
         </div>

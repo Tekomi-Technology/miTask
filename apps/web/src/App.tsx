@@ -195,7 +195,7 @@ function AdminShell() {
           <Link to="/admin/users" className="brand" style={{ textDecoration: 'none', color: 'inherit' }}>
             <img src="/edm-emblem.png" alt={t('EDM logo')} />
             <div>
-              <strong>{t('EDM Tasks')}</strong>
+              <strong>{t('miTask')}</strong>
               <small>{t('Administration')}</small>
             </div>
           </Link>
@@ -204,7 +204,7 @@ function AdminShell() {
           <NavItem to="/admin/api-keys" icon={<KeyRound size={20} />} label={t('API keys')} />
           <NavItem to="/admin/security" icon={<ShieldCheck size={20} />} label={t('Sign-in security')} />
           <NavItem to="/admin/api-docs" icon={<BookOpen size={20} />} label={t('API documentation')} />
-          <div className="version">{t('EDM Tasks · version 1.0')}</div>
+          <div className="version">{t('miTask · version 1.0')}</div>
         </nav>
         <div className="main">
           <header className="topbar">
@@ -246,7 +246,7 @@ function ShellLayout() {
           <Link to="/" className="brand" style={{ textDecoration: 'none', color: 'inherit' }}>
             <img src="/edm-emblem.png" alt={t('EDM logo')} />
             <div>
-              <strong>{t('EDM Tasks')}</strong>
+              <strong>{t('miTask')}</strong>
               <small>{t('Electricidade de Moçambique')}</small>
             </div>
           </Link>
@@ -294,7 +294,7 @@ function ShellLayout() {
               <NavItem to="/reports" icon={<BarChart3 size={20} />} label={t('Reports')} />
             </>
           )}
-          <div className="version">{t('EDM Tasks · version 1.0')}</div>
+          <div className="version">{t('miTask · version 1.0')}</div>
         </nav>
         <div className="main">
           <header className="topbar">

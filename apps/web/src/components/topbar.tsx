@@ -238,9 +238,7 @@ export function HelpButton() {
               </div>
             ))}
           </dl>
-          <div className="meta">
-            {t('For an account or access problem, ask your EDM Tasks administrator.')}
-          </div>
+          <div className="meta">{t('For an account or access problem, ask your miTask administrator.')}</div>
         </div>
       )}
     </div>

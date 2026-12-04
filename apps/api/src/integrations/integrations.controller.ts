@@ -29,7 +29,7 @@ export class IntegrationsController {
     return this.integrations.overview();
   }
 
-  /** "API documentation" in the admin area: what the other EDM systems can call, and the events EDM Tasks sends them. */
+  /** "API documentation" in the admin area: what the other EDM systems can call, and the events miTask sends them. */
   @Get('docs')
   @Roles('admin')
   apiDocs(): IntegrationDocs {

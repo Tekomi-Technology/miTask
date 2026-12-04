@@ -8,17 +8,17 @@ export const sms = {
   customerWorking: (code: string) => `EDM: O técnico está a trabalhar no seu pedido ${code}.`,
   customerClosed: (code: string) => `EDM: O seu pedido ${code} foi resolvido. Obrigado.`,
   managerNewTicket: (code: string, title: string) =>
-    `EDM Tasks: Novo ticket ${code} (${title}) aguarda atribuição.`,
+    `miTask: Novo ticket ${code} (${title}) aguarda atribuição.`,
   staffAssigned: (code: string, title: string) =>
-    `EDM Tasks: Novo trabalho ${code} – ${title}. Abra a app EDM Field.`,
+    `miTask: Novo trabalho ${code} – ${title}. Abra a app EDM Field.`,
   teamJob: (code: string, title: string) =>
-    `EDM Tasks: Novo trabalho para a equipa ${code} – ${title}. Quem aceitar primeiro na app fica com ele.`,
+    `miTask: Novo trabalho para a equipa ${code} – ${title}. Quem aceitar primeiro na app fica com ele.`,
   teamJobReminder: (code: string, title: string) =>
-    `EDM Tasks: O trabalho ${code} – ${title} ainda não tem técnico. Aceite-o na app EDM Field.`,
-  managerReopened: (code: string) => `EDM Tasks: O ticket ${code} foi reaberto. Por favor atribua novamente.`,
+    `miTask: O trabalho ${code} – ${title} ainda não tem técnico. Aceite-o na app EDM Field.`,
+  managerReopened: (code: string) => `miTask: O ticket ${code} foi reaberto. Por favor atribua novamente.`,
   managerDeclined: (code: string, staffName: string) =>
-    `EDM Tasks: ${staffName} recusou o ticket ${code}. Por favor atribua a outra pessoa.`,
-  staffUnassigned: (code: string) => `EDM Tasks: O trabalho ${code} foi passado a outro técnico.`,
+    `miTask: ${staffName} recusou o ticket ${code}. Por favor atribua a outra pessoa.`,
+  staffUnassigned: (code: string) => `miTask: O trabalho ${code} foi passado a outro técnico.`,
   customerKnownOutage: (code: string) =>
     `EDM: Recebemos o seu pedido ${code}. Já sabemos da avaria na sua zona e uma equipa está a trabalhar nela.`,
   customerPowerBack: (code: string) =>
@@ -27,12 +27,12 @@ export const sms = {
     `EDM: Pedido ${code}: a equipa continua a trabalhar na avaria da sua zona. Avisaremos quando a energia voltar.`,
   newIncident: (code: string, title: string) => `EDM: Novo incidente de rede ${code} – ${title}.`,
   staffDueSoon: (code: string, minutes: number) =>
-    `EDM Tasks: O trabalho ${code} tem de ficar pronto em ${minutes} min.`,
-  late: (code: string, title: string) => `EDM Tasks: O ticket ${code} (${title}) passou o prazo.`,
+    `miTask: O trabalho ${code} tem de ficar pronto em ${minutes} min.`,
+  late: (code: string, title: string) => `miTask: O ticket ${code} (${title}) passou o prazo.`,
   badlyLate: (code: string, title: string, hours: number) =>
-    `EDM Tasks: O ticket ${code} (${title}) está muito atrasado (${hours} h desde a abertura).`,
+    `miTask: O ticket ${code} (${title}) está muito atrasado (${hours} h desde a abertura).`,
   staffAlarmsCleared: (code: string) =>
-    `EDM Tasks: O NMS diz que todos os alarmes do ${code} terminaram. Confirme no local e feche o trabalho na app.`,
+    `miTask: O NMS diz que todos os alarmes do ${code} terminaram. Confirme no local e feche o trabalho na app.`,
   customerSurveyReceived: (code: string) =>
     `EDM: Recebemos o seu pedido de ligação (${code}). Um técnico vai visitar o local para uma vistoria.`,
   customerSurveyDone: (code: string) =>
@@ -44,9 +44,8 @@ export const sms = {
   customerConnected: (code: string) => `EDM: A sua ligação ${code} está ativa. Bem-vindo à EDM!`,
   boNewHelp: (who: string, kind: string) => `EDM BO: ${who} pede ajuda (${kind}). Veja os pedidos de ajuda.`,
   staffHelpReply: (body: string) => `EDM BO: ${body}`.slice(0, 300),
-  staffNote: (code: string, from: string, text: string) =>
-    `EDM Tasks ${code} – ${from}: ${text}`.slice(0, 300),
-  staffCancelled: (code: string) => `EDM Tasks: O trabalho ${code} foi cancelado. Não é preciso ir ao local.`
+  staffNote: (code: string, from: string, text: string) => `miTask ${code} – ${from}: ${text}`.slice(0, 300),
+  staffCancelled: (code: string) => `miTask: O trabalho ${code} foi cancelado. Não é preciso ir ao local.`
 };
 
 /** Titles of push notifications to the EDM Field app; the text is the same as the SMS. */

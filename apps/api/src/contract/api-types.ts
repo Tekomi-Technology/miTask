@@ -648,7 +648,7 @@ export interface IntegrationDocOperation {
   example: unknown;
 }
 
-/** An event EDM Tasks posts to the other system. */
+/** An event miTask posts to the other system. */
 export interface IntegrationDocWebhook {
   event: string;
   description: string;

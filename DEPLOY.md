@@ -28,8 +28,8 @@ only (nothing else is reachable from outside):
 
 ```bash
 # 1. Code
-git clone https://github.com/Tekomi-Technology/EDM-Task-Management.git
-cd EDM-Task-Management
+git clone https://github.com/Tekomi-Technology/miTask.git
+cd miTask
 
 # 2. Backend: settings (replace every change-me with `openssl rand -hex 32`), then build and start
 cp apps/api/.env.example apps/api/.env && chmod 600 apps/api/.env && nano apps/api/.env
@@ -147,7 +147,7 @@ Then change the server's nginx site to the one above (keep the HTTPS lines certb
 Nightly from cron (`crontab -e`), with the full path of the repository:
 
 ```
-15 2 * * *  /root/EDM-Task-Management/apps/api/scripts/backup.sh >> /var/log/edm-backup.log 2>&1
+15 2 * * *  /root/miTask/apps/api/scripts/backup.sh >> /var/log/edm-backup.log 2>&1
 ```
 
 Backups go to `apps/api/backups`; copy them off the server as well (another machine, object storage).

@@ -268,8 +268,8 @@ export const pt: Record<string, string> = {
   'EDM customer · 1455': 'Cliente EDM · 1455',
   'EDM logo': 'Logótipo EDM',
   'EDM office': 'Escritório EDM',
-  'EDM Tasks': 'EDM Tasks',
-  'EDM Tasks · version 1.0': 'EDM Tasks · versão 1.0',
+  miTask: 'miTask',
+  'miTask · version 1.0': 'miTask · versão 1.0',
   'Electricidade de Moçambique': 'Electricidade de Moçambique',
   'Email (optional)': 'Email (opcional)',
   'Equipment or place': 'Equipamento ou local',
@@ -298,8 +298,8 @@ export const pt: Record<string, string> = {
   'Fixed on time': 'Reparado dentro do prazo',
   'Fixed the first time': 'Reparado à primeira vez',
   'Fixed within': 'Reparado em',
-  'For an account or access problem, ask your EDM Tasks administrator.':
-    'Para um problema de conta ou de acesso, fale com o administrador do EDM Tasks.',
+  'For an account or access problem, ask your miTask administrator.':
+    'Para um problema de conta ou de acesso, fale com o administrador do miTask.',
   'found the van short of material': 'encontrou a viatura sem material suficiente',
   Free: 'Livre',
   From: 'De',
@@ -780,8 +780,7 @@ export const pt: Record<string, string> = {
   'Copy the command': 'Copiar o comando',
   'Copy the example': 'Copiar o exemplo',
   'date and time, ISO 8601': 'data e hora, ISO 8601',
-  'EDM Tasks posts each event to the address set in':
-    'O EDM Tasks envia cada evento para o endereço definido em',
+  'miTask posts each event to the address set in': 'O miTask envia cada evento para o endereço definido em',
   Example: 'Exemplo',
   'Example of what to send': 'Exemplo do que enviar',
   'group of fields': 'grupo de campos',
@@ -799,11 +798,11 @@ export const pt: Record<string, string> = {
   'Required?': 'Obrigatório?',
   'Signing in': 'Autenticação',
   text: 'texto',
-  'The APIs the other EDM systems call to send work here, and what EDM Tasks sends back. Read from the running API, so it always matches it.':
-    'As APIs que os outros sistemas da EDM chamam para enviar trabalho para aqui, e o que o EDM Tasks devolve. Lidas da API em execução, por isso coincidem sempre com ela.',
+  'The APIs the other EDM systems call to send work here, and what miTask sends back. Read from the running API, so it always matches it.':
+    'As APIs que os outros sistemas da EDM chamam para enviar trabalho para aqui, e o que o miTask devolve. Lidas da API em execução, por isso coincidem sempre com ela.',
   'The header': 'O cabeçalho',
   'true / false': 'verdadeiro / falso',
-  'What EDM Tasks sends back': 'O que o EDM Tasks devolve',
+  'What miTask sends back': 'O que o miTask devolve',
   'whole number': 'número inteiro',
   '{0}–{1} characters': '{0}–{1} caracteres',
   'up to {0} characters': 'até {0} caracteres',
@@ -1057,8 +1056,8 @@ export const pt: Record<string, string> = {
   'Technical task management': 'Gestão de trabalhos técnicos',
   'Temporary password': 'Palavra-passe temporária',
   'The current password is wrong.': 'A palavra-passe atual está errada.',
-  'The other EDM systems call EDM Tasks with these keys.':
-    'Os outros sistemas da EDM chamam o EDM Tasks com estas chaves.',
+  'The other EDM systems call miTask with these keys.':
+    'Os outros sistemas da EDM chamam o miTask com estas chaves.',
   'The password must not contain your username.': 'A palavra-passe não pode conter o seu nome de utilizador.',
   'The password needs at least {0} characters.': 'A palavra-passe precisa de pelo menos {0} caracteres.',
   'The password needs letters and digits.': 'A palavra-passe precisa de letras e algarismos.',

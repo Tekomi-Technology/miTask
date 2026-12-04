@@ -267,8 +267,8 @@ export const vi: Record<string, string> = {
   'EDM customer · 1455': 'Khách hàng EDM · 1455',
   'EDM logo': 'Logo EDM',
   'EDM office': 'Văn phòng EDM',
-  'EDM Tasks': 'EDM Tasks',
-  'EDM Tasks · version 1.0': 'EDM Tasks · phiên bản 1.0',
+  miTask: 'miTask',
+  'miTask · version 1.0': 'miTask · phiên bản 1.0',
   'Electricidade de Moçambique': 'Electricidade de Moçambique',
   'Email (optional)': 'Email (không bắt buộc)',
   'Equipment or place': 'Thiết bị hoặc địa điểm',
@@ -296,8 +296,8 @@ export const vi: Record<string, string> = {
   'Fixed on time': 'Sửa đúng hạn',
   'Fixed the first time': 'Sửa được ngay lần đầu',
   'Fixed within': 'Sửa xong trong',
-  'For an account or access problem, ask your EDM Tasks administrator.':
-    'Nếu gặp vấn đề về tài khoản hoặc quyền truy cập, hãy liên hệ quản trị viên EDM Tasks.',
+  'For an account or access problem, ask your miTask administrator.':
+    'Nếu gặp vấn đề về tài khoản hoặc quyền truy cập, hãy liên hệ quản trị viên miTask.',
   'found the van short of material': 'phát hiện xe thiếu vật tư',
   Free: 'Rảnh',
   From: 'Từ',
@@ -767,7 +767,7 @@ export const vi: Record<string, string> = {
   'You are here': 'Bạn đang ở đây',
   'Field name': 'Tên trường',
   'Answer 2xx when received. On 5xx or no answer it is sent again; on 4xx it is not.':
-    'Nhận được thì trả mã 2xx. Nếu trả 5xx hoặc không trả lời, EDM Tasks sẽ gửi lại; nếu trả 4xx thì không gửi lại.',
+    'Nhận được thì trả mã 2xx. Nếu trả 5xx hoặc không trả lời, miTask sẽ gửi lại; nếu trả 4xx thì không gửi lại.',
   any: 'bất kỳ',
   'API documentation': 'Tài liệu API',
   Copied: 'Đã chép',
@@ -776,8 +776,7 @@ export const vi: Record<string, string> = {
   'Copy the command': 'Chép lệnh',
   'Copy the example': 'Chép ví dụ',
   'date and time, ISO 8601': 'ngày giờ, chuẩn ISO 8601',
-  'EDM Tasks posts each event to the address set in':
-    'EDM Tasks gửi (POST) từng sự kiện tới địa chỉ cấu hình ở',
+  'miTask posts each event to the address set in': 'miTask gửi (POST) từng sự kiện tới địa chỉ cấu hình ở',
   Example: 'Ví dụ',
   'Example of what to send': 'Ví dụ nội dung gửi',
   'group of fields': 'nhóm trường',
@@ -795,11 +794,11 @@ export const vi: Record<string, string> = {
   'Required?': 'Bắt buộc?',
   'Signing in': 'Đăng nhập',
   text: 'chữ',
-  'The APIs the other EDM systems call to send work here, and what EDM Tasks sends back. Read from the running API, so it always matches it.':
-    'Các API mà hệ thống khác của EDM gọi để gửi việc vào đây, và những gì EDM Tasks gửi ngược lại. Lấy trực tiếp từ API đang chạy nên luôn khớp với API.',
+  'The APIs the other EDM systems call to send work here, and what miTask sends back. Read from the running API, so it always matches it.':
+    'Các API mà hệ thống khác của EDM gọi để gửi việc vào đây, và những gì miTask gửi ngược lại. Lấy trực tiếp từ API đang chạy nên luôn khớp với API.',
   'The header': 'Header',
   'true / false': 'đúng / sai (true / false)',
-  'What EDM Tasks sends back': 'EDM Tasks gửi ngược lại',
+  'What miTask sends back': 'miTask gửi ngược lại',
   'whole number': 'số nguyên',
   '{0}–{1} characters': '{0}–{1} ký tự',
   'up to {0} characters': 'tối đa {0} ký tự',
@@ -1043,8 +1042,8 @@ export const vi: Record<string, string> = {
   'Technical task management': 'Quản lý công việc kỹ thuật',
   'Temporary password': 'Mật khẩu tạm',
   'The current password is wrong.': 'Mật khẩu hiện tại không đúng.',
-  'The other EDM systems call EDM Tasks with these keys.':
-    'Các hệ thống khác của EDM dùng những khóa này để gọi vào EDM Tasks.',
+  'The other EDM systems call miTask with these keys.':
+    'Các hệ thống khác của EDM dùng những khóa này để gọi vào miTask.',
   'The password must not contain your username.': 'Mật khẩu không được chứa tên đăng nhập.',
   'The password needs at least {0} characters.': 'Mật khẩu cần ít nhất {0} ký tự.',
   'The password needs letters and digits.': 'Mật khẩu cần có cả chữ và số.',
